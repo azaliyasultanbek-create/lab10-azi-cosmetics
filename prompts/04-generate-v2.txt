@@ -1,0 +1,29 @@
+PROMPT 04 — Second code generation (from the IMPROVED design)
+Where: VS Code → Copilot Chat (Agent mode), figma MCP server running
+Selection: "Desktop — 1440", "Mobile — 390" and "Mobile Menu — Open" frames on the "Improved Design" page
+
+-----
+#get_design_context <DESKTOP_FRAME_LINK>
+#get_design_context <MOBILE_FRAME_LINK>
+#get_design_context <MOBILE_MENU_FRAME_LINK>
+#get_variable_defs <DESKTOP_FRAME_LINK>
+
+Generate the AZI Cosmetics landing page again from this improved Figma design.
+
+Requirements:
+- Same technology as version 1: HTML5, CSS3, vanilla JavaScript, no dependencies.
+- Turn EVERY Figma variable (colors, spacing, radius, typography) into a CSS custom property
+  with the same name (for example space/24 becomes --space-24) and use only these variables in the CSS.
+- Use the layer names as BEM class names (for example "Product Card" > "Product Footer"
+  becomes .product-card__footer).
+- Build Button and Product Card as reusable components that match their Figma variants
+  (Button: Type, Size, State; Product Card: Badge, State). Render the product cards from a
+  JavaScript array with one card template function.
+- Respect Auto Layout: the product card footer is pinned to the bottom so all buttons align;
+  images keep the locked aspect ratios.
+- Mobile (<=768px): hero image first, hamburger menu that opens the "Mobile Menu — Open" layout,
+  stacked full-width newsletter form.
+- Accessibility: labelled email input, aria-expanded on the menu button, visible focus styles.
+- Write the final version to the project root (index.html, style.css, script.js, assets/).
+  Do not modify versions/v1/.
+-----

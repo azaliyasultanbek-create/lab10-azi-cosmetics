@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Hair Care category"><defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#B8956A"/><stop offset=".5" stop-color="#E8D2AE"/><stop offset="1" stop-color="#A9845A"/></linearGradient>
+<linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#C98892"/><stop offset=".45" stop-color="#E2B3B9"/><stop offset="1" stop-color="#B76E79"/></linearGradient>
+<linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#F2E6E4"/><stop offset=".5" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E6D5D3"/></linearGradient>
+</defs><rect width="100%" height="100%" fill="#F3E5E5"/><circle cx="200" cy="200" r="150" fill="#FFF9F8" opacity=".7"/><ellipse cx="200" cy="284" rx="70" ry="10" fill="#000" opacity=".08"/><rect x="160" y="140" width="80" height="140" rx="24" fill="url(#w)" stroke="#E1CBC8"/><rect x="182" y="110" width="36" height="34" rx="6" fill="url(#g)"/><rect x="176" y="190" width="48" height="40" rx="3" fill="#F3E5E5"/></svg>

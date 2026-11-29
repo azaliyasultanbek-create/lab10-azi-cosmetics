@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AZI Cosmetics — Clean Beauty Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">AZI <span>Cosmetics</span></a>
+      <nav class="nav">
+        <a href="#categories">Shop</a>
+        <a href="#products">Bestsellers</a>
+        <a href="#about">About</a>
+        <a href="#newsletter">Contact</a>
+      </nav>
+      <button class="cart-btn" aria-label="Shopping cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">New Collection 2026</p>
+        <h1>Reveal your natural glow</h1>
+        <p class="hero-desc">Thoughtfully formulated skincare and makeup made with clean ingredients, gentle on your skin and kind to the planet.</p>
+        <a href="#products" class="btn btn-primary">Shop Now</a>
+      </div>
+      <div class="hero-image">
+        <img src="assets/hero.svg" alt="AZI serum, cream and lipstick on stone podiums">
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <h2>Shop by Category</h2>
+      <div class="category-grid">
+        <a href="#products" class="category-card">
+          <img src="assets/category-skincare.svg" alt="Skincare">
+          <h3>Skincare</h3>
+        </a>
+        <a href="#products" class="category-card">
+          <img src="assets/category-makeup.svg" alt="Makeup">
+          <h3>Makeup</h3>
+        </a>
+        <a href="#products" class="category-card">
+          <img src="assets/category-fragrance.svg" alt="Fragrance">
+          <h3>Fragrance</h3>
+        </a>
+        <a href="#products" class="category-card">
+          <img src="assets/category-haircare.svg" alt="Hair care">
+          <h3>Hair Care</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="products" id="products">
+    <div class="container">
+      <h2>Featured Products</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="assets/product-serum.svg" alt="Rose Glow Vitamin C Serum">
+          <h3>Rose Glow Vitamin C Serum</h3>
+          <p class="price">$38.00</p>
+          <button class="btn btn-small add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="assets/product-lipstick.svg" alt="Velvet Matte Lipstick">
+          <h3>Velvet Matte Lipstick — Dusty Rose</h3>
+          <p class="price">$24.00</p>
+          <button class="btn btn-small add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="assets/product-cream.svg" alt="Hydra Silk Day Cream">
+          <h3>Hydra Silk Day Cream</h3>
+          <p class="price">$42.00</p>
+          <button class="btn btn-small add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="assets/product-perfume.svg" alt="Petal Mist Eau de Parfum">
+          <h3>Petal Mist Eau de Parfum</h3>
+          <p class="price">$68.00</p>
+          <button class="btn btn-small add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <img src="assets/about.svg" alt="AZI cream jar among rose petals">
+      <div class="about-text">
+        <h2>Beauty that feels like you</h2>
+        <p>AZI Cosmetics was founded with one simple idea: beauty products should care for your skin, not hide it. Every formula is dermatologist-tested, cruelty-free and made without parabens or sulfates.</p>
+        <p>We create small-batch essentials in soft, wearable shades so your everyday routine feels effortless.</p>
+        <a href="#products" class="btn btn-outline">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter" id="newsletter">
+    <div class="container">
+      <h2>Join the AZI Club</h2>
+      <p>Subscribe and get 10% off your first order, plus early access to new launches.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p class="form-message"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#" class="logo">AZI <span>Cosmetics</span></a>
+        <p>Clean beauty essentials for every day.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>hello@azicosmetics.com</p>
+        <p>+7 (700) 123-45-67</p>
+        <p>Almaty, Kazakhstan</p>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+        <a href="https://tiktok.com" target="_blank">TikTok</a>
+        <a href="https://pinterest.com" target="_blank">Pinterest</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 AZI Cosmetics. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

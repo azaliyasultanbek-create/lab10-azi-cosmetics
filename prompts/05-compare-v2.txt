@@ -1,0 +1,9 @@
+PROMPT 05 — Before-and-after comparison (v1 vs. v2)
+Where: VS Code → Copilot Chat
+Attach: first-generated-website.png and final-generated-website.png (desktop + mobile)
+
+-----
+Compare version 1 (versions/v1/) and version 2 (project root) of the AZI Cosmetics website.
+Make a table: First version | Improved version | What changed | Why the result became better.
+Relate every improvement to the change that was made in the Figma design.
+-----

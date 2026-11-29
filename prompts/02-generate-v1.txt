@@ -1,0 +1,20 @@
+PROMPT 02 — First code generation (from the ORIGINAL design)
+Where: VS Code → Copilot Chat (Agent mode), figma MCP server running
+Selection: "Desktop — 1440" frame on the "Original Design" page (also send the "Mobile — 390" link)
+
+-----
+#get_design_context <DESKTOP_FRAME_LINK>
+#get_design_context <MOBILE_FRAME_LINK>
+
+Generate a responsive landing page for "AZI Cosmetics" from this Figma design.
+
+Requirements:
+- Plain HTML5, CSS3 and minimal vanilla JavaScript. No frameworks, no Tailwind, no build tools.
+- Files: index.html, style.css, script.js, and an assets/ folder for images.
+- Use semantic HTML (header, nav, section, footer, h1-h3).
+- Turn the Figma color variables into CSS custom properties.
+- Match the layout, spacing, font sizes and colors of the design as closely as possible.
+- Desktop layout from the 1440 frame, mobile layout (<=768px) from the 390 frame.
+- Make "Add to Cart" increase the cart counter and make the newsletter form show a thank-you message.
+- Save the result in versions/v1/.
+-----

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720" role="img" aria-label="AZI Cosmetics serum, cream and lipstick arranged on stone podiums">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3E5E5"/>
+      <stop offset="1" stop-color="#EBD3D3"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C98892"/>
+      <stop offset=".45" stop-color="#E2B3B9"/>
+      <stop offset="1" stop-color="#B76E79"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B8956A"/>
+      <stop offset=".5" stop-color="#E8D2AE"/>
+      <stop offset="1" stop-color="#A9845A"/>
+    </linearGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F7EEEC"/>
+      <stop offset=".5" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E9D9D7"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF9F8"/>
+      <stop offset="1" stop-color="#E9D6D3"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="720" fill="url(#bg)"/>
+  <path d="M120 720V300a200 200 0 0 1 400 0v420z" fill="#FFF9F8" opacity=".55"/>
+  <circle cx="470" cy="150" r="70" fill="#FFFFFF" opacity=".5"/>
+  <!-- leaves -->
+  <g fill="#C9A9A6" opacity=".55">
+    <path d="M70 260c60-40 120-20 150 30-60 20-120 10-150-30z"/>
+    <path d="M560 420c-50-50-110-40-140 5 55 25 110 25 140-5z"/>
+  </g>
+  <!-- podiums -->
+  <ellipse cx="220" cy="560" rx="130" ry="26" fill="#DCC2BF"/>
+  <rect x="90" y="560" width="260" height="160" fill="url(#stone)"/>
+  <ellipse cx="220" cy="560" rx="130" ry="26" fill="#FFF9F8"/>
+  <ellipse cx="450" cy="610" rx="110" ry="22" fill="#DCC2BF"/>
+  <rect x="340" y="610" width="220" height="110" fill="url(#stone)"/>
+  <ellipse cx="450" cy="610" rx="110" ry="22" fill="#FFF9F8"/>
+  <!-- serum bottle -->
+  <ellipse cx="220" cy="556" rx="62" ry="10" fill="#000" opacity=".08"/>
+  <rect x="168" y="350" width="104" height="205" rx="22" fill="url(#glass)"/>
+  <rect x="182" y="370" width="14" height="160" rx="7" fill="#FFFFFF" opacity=".35"/>
+  <rect x="196" y="318" width="48" height="36" rx="6" fill="url(#gold)"/>
+  <path d="M204 318v-70a16 16 0 0 1 32 0v70z" fill="#292323"/>
+  <rect x="186" y="430" width="68" height="64" rx="4" fill="#FFF9F8" opacity=".92"/>
+  <text x="220" y="458" font-family="Lora, Georgia, serif" font-size="18" text-anchor="middle" fill="#292323" letter-spacing="3">AZI</text>
+  <text x="220" y="478" font-family="Inter, Arial, sans-serif" font-size="7" text-anchor="middle" fill="#8A7777" letter-spacing="1.5">ROSE GLOW SERUM</text>
+  <!-- cream jar -->
+  <ellipse cx="450" cy="606" rx="70" ry="10" fill="#000" opacity=".08"/>
+  <rect x="385" y="540" width="130" height="66" rx="14" fill="url(#jar)"/>
+  <rect x="380" y="508" width="140" height="40" rx="10" fill="url(#gold)"/>
+  <text x="450" y="584" font-family="Lora, Georgia, serif" font-size="15" text-anchor="middle" fill="#B76E79" letter-spacing="3">AZI</text>
+  <!-- lipstick -->
+  <g transform="translate(330 470)">
+    <rect x="0" y="40" width="34" height="96" rx="4" fill="#292323"/>
+    <rect x="2" y="24" width="30" height="22" rx="2" fill="url(#gold)"/>
+    <path d="M6 24V-6l22-14v44z" fill="#9E4F5C"/>
+  </g>
+</svg>

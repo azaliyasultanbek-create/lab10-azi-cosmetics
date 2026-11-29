@@ -1,0 +1,12 @@
+PROMPT 03 — First comparison (design vs. generated v1)
+Where: VS Code → Copilot Chat
+Attach: screenshots/original-figma-design.png and screenshots/first-generated-website.png (+ mobile)
+
+-----
+#get_screenshot <DESKTOP_FRAME_LINK>
+
+Compare the Figma design above with the attached screenshot of the generated website.
+Make a table with the columns: Design element | Original Figma design | First generated version | Identified problem.
+Check spacing and margins, colors, typography, component sizes, image positioning,
+alignment and responsiveness. Only report differences you can actually see.
+-----

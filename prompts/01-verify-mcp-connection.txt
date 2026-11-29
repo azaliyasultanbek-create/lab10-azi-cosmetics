@@ -1,0 +1,15 @@
+PROMPT 01 — Verify the Figma MCP connection
+Where: VS Code → Copilot Chat (Agent mode) with the "figma" MCP server started
+Before sending: in Figma, select the "Desktop — 1440" frame on the "Original Design" page,
+right-click → Copy link to selection, and paste the link where it says <FIGMA_LINK>.
+
+-----
+#get_design_context <FIGMA_LINK>
+
+Using the Figma MCP server, read the selected frame and list:
+1. The top-level layer names.
+2. The color and number variables used.
+3. The components and variants found.
+Do not write any code yet.
+-----
+Save the response as evidence (screenshot: screenshots/mcp-connection-verified.png).
