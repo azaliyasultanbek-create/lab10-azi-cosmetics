@@ -137,4 +137,4 @@ Overall, this laboratory work helped me better understand the connection between
 
 - **Figma:** https://www.figma.com/design/rrdGOVdn7FBKfQRKAX0pym
 - **GitHub Repository:** https://github.com/azaliyasultanbek-create/lab10-azi-cosmetics
-- **Live Website:** [Add the deployed website URL if available]
+- **Live Website:** https://azaliyasultanbek-create.github.io/lab10-azi-cosmetics/
